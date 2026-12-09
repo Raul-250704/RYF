@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Francisco Mendoza">
+    <title>Francisco Mendoza | Portafolio & CV Web</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Tipografías modernas -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <!-- Iconos FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- MENÚ DE NAVEGACIÓN FIJO -->
+    <header class="navbar no-print">
+        <div class="nav-container">
+            <a href="#inicio" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>FM<span class="logo-bracket">/&gt;</span>
+            </a>
+
+            <!-- Checkbox oculto para menú móvil sin JS extra -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </label>
+
+            <nav class="nav-links">
+                <a href="#inicio">Inicio</a>
+                <a href="#sobre-mi">Sobre mí</a>
+                <a href="#habilidades">Habilidades</a>
+                <a href="#proyectos">Proyectos</a>
+                <a href="#educacion">Educación</a>
+                <a href="#contacto" class="nav-cta">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- SECCIÓN HERO (PORTADA WEB) -->
+    <section id="inicio" class="hero-section">
+        <div class="hero-glow"></div>
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <span class="badge-available">
+                    <span class="dot"></span> Disponible para prácticas y colaboración
+                </span>
+                <h1>Hola, soy <br><span class="gradient-text">Francisco Mendoza</span></h1>
+                <p class="hero-subtitle">
+                    Estudiante de <strong>Desarrollo de Software Multiplataforma</strong>, 
+                    aprendiendo <strong>Análisis de Datos</strong> y <strong>Cloud Computing</strong>.
+                </p>
+                <p class="hero-desc">
+                    Tengo 20 años y construyo soluciones digitales con enfoque práctico, aprendizaje constante 
+                    y valores sólidos basados en la honestidad, la amabilidad y la humildad.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#proyectos" class="btn btn-primary">
+                        <i class="fa-solid fa-code"></i> Ver Proyectos
+                    </a>
+                    <button onclick="window.print()" class="btn btn-secondary no-print">
+                        <i class="fa-solid fa-file-pdf"></i> Descargar CV (PDF)
+                    </button>
+                </div>
+            </div>
+
+            <!-- Tarjeta visual tipo terminal / código -->
+            <div class="hero-visual">
+                <div class="code-window">
+                    <div class="window-header">
+                        <span class="win-dot red"></span>
+                        <span class="win-dot yellow"></span>
+                        <span class="win-dot green"></span>
+                        <span class="win-title">francisco_mendoza.json</span>
+                    </div>
+                    <pre class="code-body"><code>{
+  <span class="key">"nombre"</span>: <span class="str">"Francisco Mendoza"</span>,
+  <span class="key">"edad"</span>: <span class="num">20</span>,
+  <span class="key">"ubicacion"</span>: <span class="str">"Xicotepec, Puebla, MX"</span>,
+  <span class="key">"carrera"</span>: <span class="str">"Desarrollo Multiplataforma"</span>,
+  <span class="key">"enfoque_actual"</span>: [
+    <span class="str">"Análisis de Datos"</span>,
+    <span class="str">"Cloud Computing"</span>,
+    <span class="str">"Desarrollo Web"</span>
+  ],
+  <span class="key">"valores"</span>: [<span class="str">"Honestidad"</span>, <span class="str">"Amabilidad"</span>, <span class="str">"Humildad"</span>]
+}</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN SOBRE MÍ -->
+    <section id="sobre-mi" class="section">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-tag">01. Perfil</span>
+                <h2>Sobre Mí</h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card main-bio">
+                    <h3>Mi historia y enfoque</h3>
+                    <p>
+                        Soy estudiante de 20 años en la <strong>Universidad Tecnológica de Xicotepec de Juárez</strong>. 
+                        Actualmente combino mis estudios en desarrollo de software multiplataforma con mi formación autodidacta 
+                        en el mundo de los datos y la infraestructura en la nube[cite: 1].
+                    </p>
+                    <p>
+                        Más allá del código, me caracterizo por ser una persona <strong>honesta, amable y humilde</strong>. 
+                        Creo firmemente que el mejor software se construye escuchando a los demás, manteniendo la disposición 
+                        para aprender de cada error y trabajando en equipo con respeto.
+                    </p>
+                </div>
+
+                <div class="values-grid">
+                    <div class="value-box">
+                        <i class="fa-solid fa-shield-heart"></i>
+                        <h4>Honestidad</h4>
+                        <p>Transparencia y compromiso real con cada tarea o entrega.</p>
+                    </div>
+                    <div class="value-box">
+                        <i class="fa-solid fa-hands-helping"></i>
+                        <h4>Amabilidad</h4>
+                        <p>Empatía y buena comunicación para colaborar en equipo.</p>
+                    </div>
+                    <div class="value-box">
+                        <i class="fa-solid fa-seedling"></i>
+                        <h4>Humildad</h4>
+                        <p>Mente abierta para recibir retroalimentación y mejorar cada día.</p>
+                    </div>
+                    <div class="value-box">
+                        <i class="fa-solid fa-bolt"></i>
+                        <h4>Curiosidad Técnica</h4>
+                        <p>Exploración constante de herramientas de datos y nube.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN HABILIDADES -->
+    <section id="habilidades" class="section section-alt">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-tag">02. Stack</span>
+                <h2>Habilidades &amp; Tecnologías</h2>
+            </div>
+
+            <div class="skills-cards">
+                <div class="skill-card">
+                    <div class="skill-icon blue"><i class="fa-solid fa-laptop-code"></i></div>
+                    <h3>Desarrollo Web &amp; Software</h3>
+                    <p>Construcción de interfaces estructuradas, responsivas y lógica básica de programación.</p>
+                    <div class="tag-list">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript Básico</span>
+                        <span>Python</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon cyan"><i class="fa-solid fa-chart-pie"></i></div>
+                    <h3>Análisis de Datos</h3>
+                    <p>En proceso de aprendizaje para limpiar, consultar y visualizar información clave.</p>
+                    <div class="tag-list">
+                        <span>SQL Básico</span>
+                        <span>Excel Avanzado</span>
+                        <span>Limpieza de Datos</span>
+                        <span>Pandas (Intro)</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon purple"><i class="fa-solid fa-cloud"></i></div>
+                    <h3>Cloud Computing &amp; Tools</h3>
+                    <p>Fundamentos de despliegue en la nube, control de versiones y flujo de trabajo moderno.</p>
+                    <div class="tag-list">
+                        <span>Fundamentos Cloud</span>
+                        <span>Git &amp; GitHub</span>
+                        <span>VS Code</span>
+                        <span>GitHub Pages</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN PROYECTOS -->
+    <section id="proyectos" class="section">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-tag">03. Portafolio</span>
+                <h2>Proyectos Académicos &amp; Prácticas</h2>
+            </div>
+
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-header">
+                        <span class="badge-cat data">Análisis de Datos</span>
+                        <a href="https://github.com/franciscomendoza-dev" target="_blank" title="Ver en GitHub"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                    <h3>Dashboard de Ventas Comerciales</h3>
+                    <p>
+                        Limpieza de registros, estructuración de tablas y generación de gráficas para identificar 
+                        productos de mayor rotación y tendencias mensuales.
+                    </p>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>Excel</span>
+                        <span>SQL</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-header">
+                        <span class="badge-cat web">Desarrollo Web</span>
+                        <a href="https://github.com/franciscomendoza-dev" target="_blank" title="Ver en GitHub"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                    <h3>Portafolio Web Interactivo</h3>
+                    <p>
+                        Página web personal diseñada con navegación fluida, arquitectura responsiva 
+                        y hoja de estilos optimizada para exportación a PDF.
+                    </p>
+                    <div class="project-tech">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>Git</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-header">
+                        <span class="badge-cat cloud">Cloud Computing</span>
+                        <a href="https://github.com/franciscomendoza-dev" target="_blank" title="Ver en GitHub"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                    <h3>Despliegue de Sitio Estático en la Nube</h3>
+                    <p>
+                        Publicación y administración de proyectos web en entornos cloud utilizando repositorios 
+                        remotos y control de ramas.
+                    </p>
+                    <div class="project-tech">
+                        <span>Cloud Basics</span>
+                        <span>GitHub</span>
+                        <span>Hosting</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN EDUCACIÓN -->
+    <section id="educacion" class="section section-alt">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-tag">04. Trayectoria</span>
+                <h2>Formación &amp; Cursos</h2>
+            </div>
+
+            <div class="edu-grid">
+                <div class="edu-card">
+                    <span class="edu-year">2024 - Actualidad</span>
+                    <h3>TSU / Ing. en Desarrollo de Software Multiplataforma</h3>
+                    <p class="edu-school">Universidad Tecnológica de Xicotepec de Juárez[cite: 1]</p>
+                    <p class="edu-desc">
+                        Aprendizaje práctico en desarrollo web, programación orientada a objetos, 
+                        bases de datos y trabajo colaborativo.
+                    </p>
+                </div>
+
+                <div class="edu-card">
+                    <span class="edu-year">2026</span>
+                    <h3>Ruta de Aprendizaje: Data Analytics &amp; Cloud</h3>
+                    <p class="edu-school">Formación Complementaria Online</p>
+                    <p class="edu-desc">
+                        Cursos introductorios en análisis exploratorio de datos, consultas SQL 
+                        y arquitectura básica de servicios en la nube.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN CONTACTO & FOOTER -->
+    <footer id="contacto" class="footer-section">
+        <div class="container">
+            <div class="contact-banner">
+                <h2>¿Trabajamos o aprendemos juntos?</h2>
+                <p>Estoy abierto a oportunidades de aprendizaje, proyectos escolares o colaboraciones.</p>
+                
+                <div class="contact-links">
+                    <a href="mailto:250567@utxicotepec.edu.mx" class="contact-item">
+                        <i class="fa-solid fa-envelope"></i> 250567@utxicotepec.edu.mx
+                    </a>
+                    <a href="tel:+527641307467" class="contact-item">
+                        <i class="fa-solid fa-phone"></i> +52 764 130 7467
+                    </a>
+                    <a href="https://github.com/franciscomendoza-dev" target="_blank" class="contact-item">
+                        <i class="fa-brands fa-github"></i> github.com/franciscomendoza-dev
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Francisco Mendoza &bull; Xicotepec de Juárez, Puebla, México.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
