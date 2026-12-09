@@ -9,74 +9,321 @@
 </head>
 <body>
 
-<header>
-    <nav class="navbar">
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        <a href="index.html" class="logo">
-            RAUL<span>.DEV</span>
-        </a>
+    <title>Raul | Desarrollador de Software</title>
 
-        <div class="otros-curriculums">
-            <span>OTROS CURRÍCULUMS</span>
+    <!-- Conectar CSS -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
 
-            <div class="enlaces">
-                <a href="yordi.html">Yordi ↗</a>
-                <a href="paco.html">Paco ↗</a>
+<body>
+
+    <!-- NAVEGACION -->
+    <header>
+        <nav class="navbar">
+
+            <a href="#" class="logo">
+                RAUL<span>.DEV</span>
+            </a>
+
+            <div class="otros">
+                <span>OTROS CURRÍCULUMS</span>
+
+                <div class="enlaces">
+                    <a href="yordi.html">Yordi ↗</a>
+                    <a href="paco.html">Paco ↗</a>
+                </div>
             </div>
-        </div>
 
-    </nav>
-</header>
+        </nav>
+    </header>
 
+    <main>
 
-<main>
+        <!-- PRESENTACION -->
+        <section class="hero">
 
-    <section id="inicio">
-        <h1>Hola, soy Raul</h1>
-        <h2>Desarrollador de Software Multiplataforma</h2>
-        <p>
-            Bienvenido a mi currículum profesional.
-            Aquí podrás conocer mi formación,
-            habilidades y proyectos.
-        </p>
-    </section>
+            <div class="hero-info">
 
-    <section id="sobre-mi">
-        <h2>Sobre mí</h2>
-        <p>
-            Soy desarrollador de software multiplataforma
-            interesado en la programación y creación
-            de soluciones tecnológicas.
-        </p>
-    </section>
+                <span class="subtitulo">
+                    <span class="punto"></span>
+                    DESARROLLADOR DE SOFTWARE
+                </span>
 
-    <section id="estudios">
-        <h2>Formación académica</h2>
-        <p>Aquí colocarás tus estudios.</p>
-    </section>
+                <h1>
+                    Hola, soy <span>Raul.</span>
+                </h1>
 
-    <section id="habilidades">
-        <h2>Habilidades técnicas</h2>
-        <p>Aquí colocarás tus conocimientos.</p>
-    </section>
+                <h2>
+                    Desarrollador de Software
+                    <span>Multiplataforma</span>
+                </h2>
 
-    <section id="proyectos">
-        <h2>Mis proyectos</h2>
-        <p>Aquí mostrarás tus trabajos realizados.</p>
-    </section>
+                <p>
+                    Soy un apasionado de la tecnología,
+                    la programación y el desarrollo de
+                    soluciones digitales. Me interesa
+                    crear aplicaciones funcionales,
+                    modernas e innovadoras.
+                </p>
 
-    <section id="experiencia">
-        <h2>Experiencia laboral</h2>
-        <p>Aquí colocarás tu experiencia.</p>
-    </section>
+                <div class="botones">
+                    <a href="#proyectos" class="btn-principal">
+                        Ver mis proyectos →
+                    </a>
 
-    <section id="contacto">
-        <h2>Contacto</h2>
-        <p>Aquí colocarás tu correo y medios de contacto.</p>
-    </section>
+                    <a href="#contacto" class="btn-secundario">
+                        Contactarme
+                    </a>
+                </div>
 
-</main>
+            </div>
 
+            <div class="hero-code">
+                <div class="code-header">
+                    <span class="circulo rojo"></span>
+                    <span class="circulo amarillo"></span>
+                    <span class="circulo verde"></span>
+                    <span>raul.js</span>
+                </div>
+
+                <pre><code>
+const raul = {
+  profesion: "Desarrollador",
+  especialidad: "Multiplataforma",
+  intereses: [
+    "Programación",
+    "Tecnología",
+    "Innovación"
+  ],
+  objetivo: "Crear soluciones"
+};
+
+                </code></pre>
+            </div>
+
+        </section>
+
+        <!-- SOBRE MI -->
+        <section class="seccion" id="sobre-mi">
+
+            <div class="titulo-seccion">
+                <span>01 / PRESENTACIÓN</span>
+                <h2>Sobre mí</h2>
+            </div>
+
+            <div class="sobre-mi">
+                <div class="sobre-texto">
+                    <h3>Convirtiendo ideas en soluciones digitales.</h3>
+
+                    <p>
+                        Soy desarrollador de software
+                        multiplataforma, interesado en el
+                        mundo de la programación y la
+                        tecnología.
+                    </p>
+
+                    <p>
+                        Me gusta aprender nuevas herramientas,
+                        resolver problemas y desarrollar
+                        proyectos que aporten soluciones
+                        mediante la tecnología.
+                    </p>
+                </div>
+
+                <div class="sobre-datos">
+                    <div class="dato">
+                        <span>Especialidad</span>
+                        <strong>Software multiplataforma</strong>
+                    </div>
+
+                    <div class="dato">
+                        <span>Área</span>
+                        <strong>Desarrollo de software</strong>
+                    </div>
+
+                    <div class="dato">
+                        <span>Interés</span>
+                        <strong>Tecnología e innovación</strong>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ESTUDIOS -->
+        <section class="seccion" id="estudios">
+
+            <div class="titulo-seccion">
+                <span>02 / EDUCACIÓN</span>
+                <h2>Formación académica</h2>
+            </div>
+
+            <div class="tarjeta">
+                <div class="tarjeta-icono">🎓</div>
+
+                <div>
+                    <h3>Desarrollo de Software Multiplataforma</h3>
+                    <p>
+                        Aquí agrega el nombre de tu institución
+                        educativa y el periodo de estudios.
+                    </p>
+                    <span class="etiqueta">Formación académica</span>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- HABILIDADES -->
+        <section class="seccion" id="habilidades">
+
+            <div class="titulo-seccion">
+                <span>03 / CONOCIMIENTOS</span>
+                <h2>Habilidades técnicas</h2>
+            </div>
+
+            <div class="habilidades">
+
+                <div class="habilidad">
+                    <span>🌐</span>
+                    <h3>HTML</h3>
+                    <p>Estructura de páginas web.</p>
+                </div>
+
+                <div class="habilidad">
+                    <span>🎨</span>
+                    <h3>CSS</h3>
+                    <p>Diseño y estilos web.</p>
+                </div>
+
+                <div class="habilidad">
+                    <span>⚡</span>
+                    <h3>JavaScript</h3>
+                    <p>Programación web interactiva.</p>
+                </div>
+
+                <div class="habilidad">
+                    <span>💻</span>
+                    <h3>Programación</h3>
+                    <p>Lógica y desarrollo de software.</p>
+                </div>
+
+                <div class="habilidad">
+                    <span>🗄️</span>
+                    <h3>Bases de datos</h3>
+                    <p>Gestión de información.</p>
+                </div>
+
+                <div class="habilidad">
+                    <span>📱</span>
+                    <h3>Multiplataforma</h3>
+                    <p>Desarrollo de aplicaciones.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PROYECTOS -->
+        <section class="seccion" id="proyectos">
+
+            <div class="titulo-seccion">
+                <span>04 / PORTAFOLIO</span>
+                <h2>Mis proyectos</h2>
+            </div>
+
+            <div class="proyectos">
+
+                <article class="proyecto">
+                    <span>01</span>
+                    <h3>Proyecto web</h3>
+                    <p>
+                        Describe aquí uno de tus proyectos
+                        y las tecnologías utilizadas.
+                    </p>
+                    <a href="#">Ver proyecto ↗</a>
+                </article>
+
+                <article class="proyecto">
+                    <span>02</span>
+                    <h3>Aplicación de software</h3>
+                    <p>
+                        Agrega información sobre una
+                        aplicación que hayas desarrollado.
+                    </p>
+                    <a href="#">Ver proyecto ↗</a>
+                </article>
+
+                <article class="proyecto">
+                    <span>03</span>
+                    <h3>Proyecto personal</h3>
+                    <p>
+                        Muestra tus trabajos y experiencias
+                        de desarrollo.
+                    </p>
+                    <a href="#">Ver proyecto ↗</a>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- EXPERIENCIA -->
+        <section class="seccion" id="experiencia">
+
+            <div class="titulo-seccion">
+                <span>05 / TRAYECTORIA</span>
+                <h2>Experiencia</h2>
+            </div>
+
+            <div class="tarjeta">
+                <div class="tarjeta-icono">💼</div>
+                <div>
+                    <h3>Experiencia profesional y académica</h3>
+                    <p>
+                        Agrega aquí tus prácticas profesionales,
+                        proyectos escolares o experiencia laboral.
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- CONTACTO -->
+        <section class="seccion contacto" id="contacto">
+
+            <div class="titulo-seccion">
+                <span>06 / CONTACTO</span>
+                <h2>Hablemos de tecnología.</h2>
+            </div>
+
+            <p>
+                Estoy interesado en seguir aprendiendo,
+                desarrollar proyectos y conocer nuevas
+                oportunidades.
+            </p>
+
+            <a href="mailto:TU_CORREO@ejemplo.com"
+               class="btn-principal">
+                Enviar correo →
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <a href="#" class="logo">RAUL<span>.DEV</span></a>
+        <p>© 2026 Raul | Portafolio profesional</p>
+    </footer>
+
+</body>
+</html>
 
 </body>
 </html>
